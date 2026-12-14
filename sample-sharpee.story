@@ -29,9 +29,8 @@ story
 ## ROOMS
 ## ===========================================================================
 
-create the Entrance Hall
+create the Entrance Hall aka hall
   a room
-  aka hall
   north to the Library
   east to the Kitchen
   south to the Garden
@@ -76,10 +75,9 @@ create the Pond
 ## THE PLAYER
 ## ===========================================================================
 
-create the adventurer
+create the adventurer aka me, myself, self
   a person
   playable
-  aka me, myself, self
   starts in the Entrance Hall
 
   As good-looking as ever.
@@ -88,17 +86,15 @@ create the adventurer
 ## THE ENTRANCE HALL
 ## ===========================================================================
 
-create the crystal chandelier
-  a thing
-  aka chandelier, crystals
+create the crystal chandelier aka chandelier, crystals
+  a thing, singular
   scenery
   in the Entrance Hall
 
   An ornate chandelier with dozens of sparkling crystals.
 
-create the brass key
-  a thing
-  aka key
+create the brass key aka key
+  a thing, singular
   in the Entrance Hall
 
   A small brass key with an intricate pattern etched into its handle.
@@ -107,25 +103,22 @@ create the brass key
 ## THE LIBRARY AND THE STUDY
 ## ===========================================================================
 
-create the bookshelves
+create the bookshelves aka shelves, books, volumes, bookshelf
   a thing
-  aka shelves, books, volumes, bookshelf
-  scenery, plural
+  scenery, plural of bookshelf
   in the Library
 
   Rows upon rows of old books. Most are too faded to read.
 
-create the reading desk
-  a supporter
-  aka desk
+create the reading desk aka desk
+  a supporter, singular
   scenery
   in the Library
 
   A sturdy oak desk with a green leather writing surface.
 
-create the dusty journal
-  a thing
-  aka journal, book, pages
+create the dusty journal aka journal, book, pages
+  a thing, singular
   openable, readable
   on the reading desk
   states: shelved, consulted
@@ -144,18 +137,16 @@ create the dusty journal
     phrase journal-text
   end on
 
-create the wooden cabinet
-  a container
-  aka cabinet, walnut cabinet, lock
+create the wooden cabinet aka cabinet, walnut cabinet, lock
+  a container, singular
   scenery, openable, lockable with the brass key
   starts locked
   in the Study
 
   A tall cabinet made of dark walnut. It has a small brass lock.
 
-create the silver locket
-  a thing
-  aka locket, chain
+create the silver locket aka locket, chain
+  a thing, singular
   in the wooden cabinet
   states: warm, glowing
 
@@ -171,33 +162,29 @@ create the silver locket
 ## THE KITCHEN
 ## ===========================================================================
 
-create the stone hearth
-  a thing
-  aka hearth, logs
+create the stone hearth aka hearth, logs
+  a thing, singular
   scenery
   in the Kitchen
 
   A large hearth, cold now, with a few charred logs inside.
 
-create the wooden table
-  a supporter
-  aka table
+create the wooden table aka table
+  a supporter, singular
   scenery
   in the Kitchen
 
   A rough-hewn table scarred by years of use.
 
-create the loaf of bread
-  a thing
-  aka loaf, bread
+create the loaf of bread aka loaf, bread
+  a thing, singular of loaves of bread
   edible
   on the wooden table
 
   A somewhat stale loaf of bread. Still edible, probably.
 
-create the ceramic mug
-  aka mug, cup
-  a container
+create the ceramic mug aka mug, cup
+  a container, singular
   on the wooden table
 
   A plain ceramic mug. It's empty.
@@ -206,25 +193,22 @@ create the ceramic mug
 ## THE GARDEN AND THE POND
 ## ===========================================================================
 
-create the stone fountain
-  a thing
-  aka fountain
+create the stone fountain aka fountain
+  a thing, singular
   scenery
   in the Garden
 
   An old fountain carved with fish and waves. No water flows here anymore.
 
-create the ivy
-  a thing
-  aka vines, wildflowers, walls
+create the ivy aka vines, wildflowers, walls
+  a thing, singular
   scenery
   in the Garden
 
   Thick green ivy covers much of the garden walls.
 
-create the rusty coin
-  a thing
-  aka coin
+create the rusty coin aka coin
+  a thing, singular
   in the Garden
   states: grimy, polished
 
@@ -236,17 +220,15 @@ create the rusty coin
     phrase coin-weight
   end after
 
-create the reeds
+create the reeds aka reed
   a thing
-  aka reed
   scenery, plural
   in the Pond
 
   Tall reeds swaying slightly, even though there is no wind.
 
-create the flat stones
+create the flat stones aka stone, stones, rock, rocks, loose stone
   a thing
-  aka stone, stones, rock, rocks, loose stone
   scenery, plural, pushable
   in the Pond
   states: settled, shifted
@@ -265,9 +247,8 @@ create the flat stones
     phrase ring-found
   end after
 
-create the golden ring
-  a thing
-  aka ring, gold ring, band
+create the golden ring aka ring, gold ring, band
+  a thing, singular
   states: buried, found
 
   A simple gold band that gleams even in dim light.
