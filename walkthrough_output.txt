@@ -121,7 +121,7 @@ You push the flat stones.
 
 You push aside one of the loose stones and discover a golden ring hidden beneath it!
 
-You have risen to the rank of an Explorer.
+You have risen to the rank of Explorer.
 
 > take golden ring
 Taken.
@@ -289,7 +289,7 @@ As you pick up the locket, it glows faintly. You feel a sense of accomplishment.
 
 Congratulations! You have found all the secrets of this place. You win!
 
-You have risen to the rank of a Winner.
+You have risen to the rank of Winner.
 
 [The story has ended. RESTART, RESTORE or UNDO]
 

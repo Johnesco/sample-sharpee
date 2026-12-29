@@ -5,7 +5,7 @@
         "contains": [
           "As you pick up the locket, it glows faintly. You feel a sense of accomplishment.",
           "Congratulations! You have found all the secrets of this place. You win!",
-          "You have risen to the rank of a Winner."
+          "You have risen to the rank of Winner."
         ]
       },
       "command": "take silver locket",

@@ -195,7 +195,7 @@
     {
       "assertions": {
         "contains": [
-          "You have scored 4 out of 10, earning you the rank of a Beginner."
+          "You have scored 4 out of 10, earning you the rank of Beginner."
         ]
       },
       "command": "score",
@@ -217,7 +217,7 @@
         "contains": [
           "You push the flat stones.",
           "discover a golden ring hidden beneath it!",
-          "You have risen to the rank of an Explorer."
+          "You have risen to the rank of Explorer."
         ],
         "states": [
           "the golden ring is found"
